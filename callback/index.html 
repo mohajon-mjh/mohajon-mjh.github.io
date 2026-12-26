@@ -1,0 +1,8 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>code</title>
+<body style="font-family:monospace;word-break:break-all;padding:16px;background:#111;color:#0f0">
+<h3>নিচের লাইনটা লং-প্রেস করে কপি করো:</h3>
+<div id="c" style="font-size:15px"></div>
+<script>document.getElementById('c').textContent=location.search;</script>
+</body>
